@@ -1,0 +1,68 @@
+# ============================================================
+# OneVault: root .gitignore (applies to backend/ and web/)
+# ============================================================
+
+# ---------- Secrets & local config ----------
+# Never commit real credentials. Commit a `.env.example` with dummy values instead.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Python (backend/) ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments (uv creates .venv). Recreate with `uv sync`.
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# NOTE: uv.lock and .python-version are committed on purpose,
+# so everyone (and CI) gets the same dependency versions.
+
+# ---------- Node / Vite (web/) ----------
+node_modules/
+.pnpm-store/
+dist-ssr/
+*.local
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# NOTE: pnpm-lock.yaml is committed for the same reason as uv.lock.
+
+# ---------- Docker / local data ----------
+# Local Postgres data if you bind-mount it into the repo.
+postgres-data/
+*.sqlite3
+*.db
+
+# ---------- Logs ----------
+logs/
+*.log
+
+# ---------- Editors & OS ----------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

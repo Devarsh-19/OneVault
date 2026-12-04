@@ -1,0 +1,129 @@
+Order,Task,Status,Phase,Area,Week
+1,Install uv and init the backend project (Python 3.13),Todo (This Week),Phase 0,DevOps,Week 1
+2,Write EMI tests first: 3 reference values + edge cases,Todo (This Week),Phase 0,Backend,Week 1
+3,Implement monthly_emi and amortization_schedule,Todo (This Week),Phase 0,Backend,Week 1
+4,Cross-check one EMI with Excel PMT,Todo (This Week),Phase 0,Learning,Week 1
+5,add_months with month-end handling + leap-year tests,Todo (This Week),Phase 0,Backend,Week 1
+6,simulate_prepayment: months and interest saved,Todo (This Week),Phase 0,Backend,Week 1
+7,xirr with Newton + bisection; test against Excel XIRR,Todo (This Week),Phase 0,Backend,Week 1
+8,docker-compose with postgres:17; run SELECT 1,Todo (This Week),Phase 0,DevOps,Week 1
+9,"First branch, PR and merge",Todo (This Week),Phase 0,DevOps,Week 1
+10,"Editor setup: VS Code extensions, format on save, .gitattributes (eol=lf)",Todo (This Week),Phase 0,DevOps,Week 1
+11,pre-commit hooks: ruff + ruff-format,Todo (This Week),Phase 0,DevOps,Week 1
+12,Debug one failing pytest with a breakpoint,Todo (This Week),Phase 0,Learning,Week 1
+13,Start docs/journal.md and docs/decisions.md,Todo (This Week),Phase 0,Learning,Week 1
+14,SQL practice: pgexercises.com Basic + Joins,Backlog,Phase 0,Learning,Weeks 1-2
+15,"Read MDN HTTP overview: methods, status codes, headers, CORS",Backlog,Phase 0,Learning,Weeks 1-2
+16,"GATE 0: pytest green, ruff clean, no float in finance/",Todo (This Week),Phase 0,Gate,Week 1
+17,"B0: MDN HTML + CSS basics, Flexbox, Grid (+ Flexbox Froggy)",Todo (This Week),Track B,Learning,Week 1
+18,"B0: Static transactions.html with form + table, works at 375 px",Todo (This Week),Track B,Frontend,Week 1
+19,"B1: javascript.info Part 1, ch 1-6, with Python notes",Todo (This Week),Track B,Learning,Weeks 1-2
+20,B1: Port 5 Python scripts to JavaScript and run with node,Todo (This Week),Track B,Frontend,Weeks 1-2
+21,B1: Async fetch of a public JSON API,Backlog,Track B,Frontend,Weeks 1-2
+22,B1: Chrome DevTools Network tab: read one request's status and JSON,Backlog,Track B,Learning,Weeks 1-2
+23,"B2: TypeScript handbook, The Basics through Narrowing",Backlog,Track B,Learning,Weeks 2-3
+24,B2: Convert B1 scripts to strict TypeScript,Backlog,Track B,Frontend,Weeks 2-3
+25,"B2: Model Account, Transaction and Direction types",Backlog,Track B,Frontend,Weeks 2-3
+26,"B3: react.dev Learn, all sections",Backlog,Track B,Learning,Weeks 3-4
+27,B3: In-memory expense list app,Backlog,Track B,Frontend,Weeks 3-4
+28,B3: Typed components + controlled form with validation,Backlog,Track B,Frontend,Weeks 3-4
+29,B4: Add Tailwind + shadcn/ui to the web app,Backlog,Track B,Frontend,Week 5
+30,B4: /health via useQuery with loading and error states,Backlog,Track B,Frontend,Week 5
+31,B4: Two routes and a nav bar,Backlog,Track B,Frontend,Week 5
+32,GATE B: explain re-renders and why the frontend never adds money,Backlog,Track B,Gate,Week 5
+33,GET /api/v1/health with DB check (503 when DB is down),Backlog,Phase 1,Backend,Week 2
+34,config.py from environment + .env.example,Backlog,Phase 1,Backend,Week 2
+35,Backend Dockerfile; compose runs api + db,Backlog,Phase 1,DevOps,Week 2
+36,Integration test for /health on real Postgres,Backlog,Phase 1,Backend,Week 2
+37,Vite React TS app calling /health via proxy,Backlog,Phase 1,Frontend,Week 2
+38,"CI: ruff, pyright, pytest with Postgres, web build",Backlog,Phase 1,DevOps,Week 2
+39,"Deploy Postgres, API and web (Vercel: /api rewrite + SPA fallback)",Backlog,Phase 1,DevOps,Week 2
+40,README: run locally in 3 commands,Backlog,Phase 1,DevOps,Week 2
+41,Prod DB: pooled connection string + pool_pre_ping,Backlog,Phase 1,DevOps,Week 2
+42,GATE 1: live URL shows API ok and DB ok; push redeploys,Backlog,Phase 1,Gate,Week 2
+43,Alembic setup + migration 001 (core tables),Backlog,Phase 2,Backend,Weeks 3-6
+44,"Auth: signup, login, refresh, logout (argon2id + JWT)",Backlog,Phase 2,Backend,Weeks 3-6
+45,Seed default categories on signup,Backlog,Phase 2,Backend,Weeks 3-6
+46,Accounts CRUD with computed balances + net worth,Backlog,Phase 2,Backend,Weeks 3-6
+47,"Transactions CRUD, filters, cursor pagination, soft delete",Backlog,Phase 2,Backend,Weeks 3-6
+48,Idempotent create with client UUID (same user only; else 409),Backlog,Phase 2,Backend,Weeks 3-6
+49,"Tests: balances, credit card sign, cross-user 404",Backlog,Phase 2,Backend,Weeks 3-6
+50,Pytest fixture: each test in a rolled-back transaction,Backlog,Phase 2,Backend,Weeks 3-6
+51,Migrations run on deploy (alembic upgrade head pre-deploy),Backlog,Phase 2,DevOps,Weeks 3-6
+52,scripts/seed_demo.py: 12 months of fake data (Faker),Backlog,Phase 2,Backend,Weeks 3-6
+53,SQL practice: pgexercises Aggregates,Backlog,Phase 2,Learning,Weeks 3-6
+54,Generate TypeScript client with Hey API,Backlog,Phase 2,Frontend,Weeks 3-6
+55,Routes + redirect to /login,Backlog,Phase 2,Frontend,Weeks 3-6
+56,Auth context with refresh-and-retry on 401,Backlog,Phase 2,Frontend,Weeks 3-6
+57,Accounts page with balances + create form,Backlog,Phase 2,Frontend,Weeks 3-6
+58,"Transactions table, quick-add, edit, delete",Backlog,Phase 2,Frontend,Weeks 3-6
+59,Money formatting with Intl.NumberFormat en-IN,Backlog,Phase 2,Frontend,Weeks 3-6
+60,Vitest + Testing Library test for quick-add validation,Backlog,Phase 2,Frontend,Weeks 3-6
+61,Check every page at 375 px in DevTools device mode,Backlog,Phase 2,Frontend,Weeks 3-6
+62,GATE 2: balances and net worth match paper,Backlog,Phase 2,Gate,Weeks 3-6
+63,"Migration: import_batches, merchant_rules, dedup columns",Backlog,Phase 3,Backend,Weeks 7-8
+64,Collect + anonymize 3 months of statements from 2 banks,Backlog,Phase 3,Learning,Weeks 7-8
+65,"Bank profile configs (columns, date format, skip rows)",Backlog,Phase 3,Backend,Weeks 7-8
+66,normalize_merchant tested on 30 real descriptions,Backlog,Phase 3,Backend,Weeks 7-8
+67,Rule engine + about 50 global rules,Backlog,Phase 3,Backend,Weeks 7-8
+68,"Import preview, commit and discard endpoints",Backlog,Phase 3,Backend,Weeks 7-8
+69,NEW / DUPLICATE / SUSPECT with occurrence counter,Backlog,Phase 3,Backend,Weeks 7-8
+70,Category override creates USER_OVERRIDE rule,Backlog,Phase 3,Backend,Weeks 7-8
+71,"Import UI: upload, preview table, commit",Backlog,Phase 3,Frontend,Weeks 7-8
+72,Reject files over 5 MB or not CSV/XLSX,Backlog,Phase 3,Backend,Weeks 7-8
+73,Real statements in data/private/ (gitignored); commit only anonymized fixtures,Backlog,Phase 3,DevOps,Weeks 7-8
+74,GATE 3: re-import adds 0 rows; 70%+ categorized by rules,Backlog,Phase 3,Gate,Weeks 7-8
+75,KPIs endpoint with month-over-month %,Backlog,Phase 4,Backend,Weeks 9-10
+76,6-month cash flow including empty months,Backlog,Phase 4,Backend,Weeks 9-10
+77,"Category breakdown with budgets, refunds netted",Backlog,Phase 4,Backend,Weeks 9-10
+78,Cumulative daily burn rate (window function),Backlog,Phase 4,Backend,Weeks 9-10
+79,Hand-computed fixture dataset + exact tests,Backlog,Phase 4,Backend,Weeks 9-10
+80,EXPLAIN ANALYZE on 10k rows; index only if needed,Backlog,Phase 4,Backend,Weeks 9-10
+81,"Dashboard UI: KPI cards, bars, donut, burn-rate line",Backlog,Phase 4,Frontend,Weeks 9-10
+82,Document the savings rate definition,Backlog,Phase 4,Backend,Weeks 9-10
+83,"Playwright smoke test: login, add, dashboard changes; run in CI",Backlog,Phase 4,Frontend,Weeks 9-10
+84,GATE 4: dashboard matches your spreadsheet to the paisa,Backlog,Phase 4,Gate,Weeks 9-10
+85,"Redis, worker and beat in compose (Asia/Kolkata)",Backlog,Phase 5,DevOps,Weeks 11-13
+86,"Migration: loans, recurring, holdings, trades, prices",Backlog,Phase 5,Backend,Weeks 11-13
+87,Recurring CRUD + upcoming 14 days endpoint,Backlog,Phase 5,Backend,Weeks 11-13
+88,run_due_recurring task + idempotency tests,Backlog,Phase 5,Backend,Weeks 11-13
+89,"Loan creation with LOAN account, EMI rule, schedule endpoint",Backlog,Phase 5,Backend,Weeks 11-13
+90,EMI split: principal transfer + interest expense,Backlog,Phase 5,Backend,Weeks 11-13
+91,Loan prepayment simulate endpoint,Backlog,Phase 5,Backend,Weeks 11-13
+92,Debt avalanche vs snowball comparison,Backlog,Phase 5,Backend,Weeks 11-13
+93,"Holdings, trades, SIP auto-log with units",Backlog,Phase 5,Backend,Weeks 11-13
+94,refresh_prices task + XIRR per holding and portfolio,Backlog,Phase 5,Backend,Weeks 11-13
+95,"UI: recurring timeline, loan slider, portfolio",Backlog,Phase 5,Frontend,Weeks 11-13
+96,"GATE 5: 60 simulated days, every payment logged once",Backlog,Phase 5,Gate,Weeks 11-13
+97,ai/llm.py wrapper with retries + llm_calls log,Backlog,Phase 6,Backend,Weeks 14-16
+98,100-merchant eval set + accuracy script,Backlog,Phase 6,Backend,Weeks 14-16
+99,Tier-2 LLM categorizer saving AI rules,Backlog,Phase 6,Backend,Weeks 14-16
+100,Plug LLM into import pipeline; rerun eval,Backlog,Phase 6,Backend,Weeks 14-16
+101,Natural-language quick-add (confirm before save),Backlog,Phase 6,Backend,Weeks 14-16
+102,Monitor 1: spend spike alerts,Backlog,Phase 6,Backend,Weeks 14-16
+103,Monitor 3: 30-day liquidity warnings,Backlog,Phase 6,Backend,Weeks 14-16
+104,Monitor 2: debt vs idle cash,Backlog,Phase 6,Backend,Weeks 14-16
+105,Chat advisor with 4 read-only tools,Backlog,Phase 6,Backend,Weeks 14-16
+106,AI kill switch + monthly spend cap,Backlog,Phase 6,Backend,Weeks 14-16
+107,"UI: insight cards, chat, natural-language quick-add",Backlog,Phase 6,Frontend,Weeks 14-16
+108,Prompts as versioned files in ai/prompts/,Backlog,Phase 6,Backend,Weeks 14-16
+109,Read Gemini prompting strategies,Backlog,Phase 6,Learning,Weeks 14-16
+110,GATE 6: eval 90%+; chat numbers verified with SQL,Backlog,Phase 6,Gate,Weeks 14-16
+111,pnpm workspace with api-client + shared packages,Backlog,Phase 7,DevOps,Weeks 17-20
+112,Expo app with 5 bottom tabs,Backlog,Phase 7,Frontend,Weeks 17-20
+113,"Login, SecureStore tokens, biometric unlock",Backlog,Phase 7,Frontend,Weeks 17-20
+114,Quick-add sheet under 5 seconds,Backlog,Phase 7,Frontend,Weeks 17-20
+115,"Mobile home: net worth, insights, cash flow, debits",Backlog,Phase 7,Frontend,Weeks 17-20
+116,Offline quick-add queue,Backlog,Phase 7,Frontend,Weeks 17-20
+117,Android APK via EAS Build,Backlog,Phase 7,DevOps,Weeks 17-20
+118,GATE 7: a full week as your only expense tracker,Backlog,Phase 7,Gate,Weeks 17-20
+119,"Sentry in API, worker and web",Backlog,Phase 8,DevOps,Ongoing
+120,Structured JSON logs with request ID,Backlog,Phase 8,DevOps,Ongoing
+121,Backups + monthly restore drill,Backlog,Phase 8,DevOps,Ongoing
+122,Rate limits on auth and AI endpoints,Backlog,Phase 8,Backend,Ongoing
+123,OWASP API Top 10 pass + Dependabot,Backlog,Phase 8,DevOps,Ongoing
+124,Password-protected PDF statement import,Backlog,Phase 8,Backend,Ongoing
+125,XLSX export + monthly PDF report,Backlog,Phase 8,Backend,Ongoing
+126,Full data export + account delete,Backlog,Phase 8,Backend,Ongoing
+127,"Show your work: README + diagram + screenshots, demo video, one blog post",Backlog,Phase 8,Learning,Ongoing
+128,GATE 8: restore drill passes; threat model explained,Backlog,Phase 8,Gate,Ongoing
