@@ -10,6 +10,9 @@
 *.pem
 *.key
 
+# Real bank statements: never commit. Only anonymized fixtures go in tests/.
+data/private/
+
 # ---------- Python (backend/) ----------
 __pycache__/
 *.py[cod]
