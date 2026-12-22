@@ -1,21 +1,22 @@
-from decimal import Decimal
-import math
+from decimal import ROUND_HALF_UP, Decimal
+
+CENT = Decimal("0.01")
+
 
 def monthly_emi(principal: Decimal, apr_pct: Decimal, months: int) -> Decimal:
-    if apr_pct <= 0: 
-        raise ValueError
-    if principal <0:
-        raise ValueError
-    r = apr_pct /12 /100
-    emi = principal * r * (1 + r)** months / (((1 + r)**months) -1)
+    """Monthly instalment for a reducing-balance loan, rounded to the paisa."""
+    if principal <= 0:
+        raise ValueError("principal must be positive")
+    if apr_pct < 0:
+        raise ValueError("apr_pct cannot be negative")
+    if months <= 0:
+        raise ValueError("months must be positive")
 
-    return round(emi, 2)
+    if apr_pct == 0:
+        emi = principal / months
+    else:
+        r = apr_pct / 12 / 100  # APR % -> monthly rate as a fraction
+        growth = (1 + r) ** months
+        emi = principal * r * growth / (growth - 1)
 
-
-
-
-P = 1000000
-R = 8.5
-T = 240
-
-print(monthly_emi(P,R,T))
+    return emi.quantize(CENT, rounding=ROUND_HALF_UP)
